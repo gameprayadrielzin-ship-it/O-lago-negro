@@ -1,0 +1,14 @@
+{
+    "usuarios": [
+        {
+            "usuario": "Tapas",
+            "senha": "2306",
+            "tipo": "mestre"
+        },
+        {
+            "usuario": "Jonas",
+            "senha": "Abc123",
+            "tipo": "jogador"
+        }
+    ]
+}

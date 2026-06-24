@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Painel do Mestre</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <h1>Painel do Mestre</h1>
+        
+        <button onclick="logout()">
+        Logout
+        </button>
+
+        <input
+            id="novoUsuario"
+            placeholder="Nome do jogador">
+
+        <input
+            id="novaSenha"
+            placeholder="Senha">
+
+        <button onclick="criarJogador()">
+            Criar Jogador
+        </button>
+
+        <hr>
+
+        <h2>Usuários</h2>
+
+        <div id="listaUsuarios">
+
+        </div>
+
+    </div>
+
+    <script src="mestre.js"></script>
+
+</body>
+
+</html>
